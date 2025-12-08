@@ -24,4 +24,4 @@ Solutions are in C#
 
 [2025](https://github.com/AdeZwart/advent-of-code/tree/main/2025/dotnet)
 Solutions are in C#
-3 :star:
+5 :star:
