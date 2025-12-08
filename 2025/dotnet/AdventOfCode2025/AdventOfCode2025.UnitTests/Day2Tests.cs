@@ -32,6 +32,14 @@
         }
 
         [Fact]
+        public void Should_Execute_Part_Two()
+        {
+            var result = (long)_day2.ExecutePart2();
+
+            Assert.Equal(4174379265, result);
+        }
+
+        [Fact]
         public void Should_Get_Invalid_Id_From_Small_Range()
         {
             _day2.Input = ["2-18"];

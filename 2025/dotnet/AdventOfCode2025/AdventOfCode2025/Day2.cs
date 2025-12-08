@@ -26,7 +26,7 @@
                 }
 
                 if (!int.TryParse(range[0].AsSpan(0, range[0].Length / 2), out int shortStart))
-                {                    
+                {
                     if (range[0].Length > 1)
                     {
                         // Whoops, something went wrong with the range start
@@ -55,13 +55,20 @@
                                            .Select(id => long.Parse($"{id}{id}"))
                                            .Where(invalidId => invalidId >= start && invalidId <= end);
 
-                foreach (var invalidId in invalidIds)
-                {
-                    Console.WriteLine($"Invalid ID: {invalidId}");
-                }
-
                 // The invalid ID is in range
                 results.AddRange(invalidIds);
+            }
+
+            return results.Sum();
+        }
+
+        public override object ExecutePart2()
+        {
+            List<long> results = [];
+
+            foreach (var rawRange in Input)
+            {
+                var range = rawRange.Split('-');
             }
 
             return results.Sum();
