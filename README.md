@@ -26,6 +26,6 @@ Solutions are in C#
 Solutions are in C#
 5 :star:
 
-[2025](https://github.com/AdeZwart/advent-of-code/tree/main/2026/dotnet)
+[2026](https://github.com/AdeZwart/advent-of-code/tree/main/2026/dotnet)
 Solutions are in C#
 4 :star:
