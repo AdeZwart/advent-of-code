@@ -9,5 +9,5 @@
         }
     }
 
-    public record Coordinate(long X, long Y);
+    public record Coordinate2D(long X, long Y);
 }
