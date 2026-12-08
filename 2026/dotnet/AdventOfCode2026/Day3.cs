@@ -1,4 +1,5 @@
 ﻿using AdventOfCode2026.Parsers;
+using AdventOfCode2026.Types;
 
 namespace AdventOfCode2026;
 
@@ -76,7 +77,7 @@ public sealed class Day3 : Day<List<List<char>>>.WithParser<GridParser>
             {
                 if (Input[y][x] == '#')
                 {
-                    trees.Add(new Tree(new Coordinate(x, y)));
+                    trees.Add(new Tree(Coordinate.CreateCoordinate(x, y)));
                 }
             }
         }
@@ -85,5 +86,4 @@ public sealed class Day3 : Day<List<List<char>>>.WithParser<GridParser>
     }
 }
 
-public record Coordinate(int X, int Y);
 public record Tree(Coordinate Coordinate);

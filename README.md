@@ -28,4 +28,4 @@ Solutions are in C#
 
 [2026](https://github.com/AdeZwart/advent-of-code/tree/main/2026/dotnet)
 Solutions are in C#
-6 :star:
+8 :star:
